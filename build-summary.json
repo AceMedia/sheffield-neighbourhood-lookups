@@ -1,0 +1,18 @@
+{
+  "built": "2026-12-21",
+  "boundary_commit": "946d7481e9d90dc926c5ac3a9eac2e8992514a25",
+  "neighbourhoods": 147,
+  "neighbourhoods_with_no_postcode": [],
+  "live_sheffield_postcodes_from_ons": 11835,
+  "postcode_rows": 11835,
+  "lsoa_rows": 343,
+  "ward_rows": 244,
+  "wards": 28,
+  "lsoas_with_no_centroid": [],
+  "counts": {
+    "lsoa_centroid_and_postcodes_disagree": 27,
+    "lsoa_not_in_sheffield_lookup": 9,
+    "outside_every_boundary": 16,
+    "placed": 11819
+  }
+}

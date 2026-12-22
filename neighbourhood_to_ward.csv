@@ -1,0 +1,148 @@
+neighbourhood,postcodes,best_fit_ward_code,best_fit_ward_name,share_in_best_fit_ward,wards_touched
+Lowedges / Low Edges,99,E05010857,Beauchief and Greenhill,0.990,2
+Batemoor,29,E05010857,Beauchief and Greenhill,1.000,1
+Jordanthorpe,36,E05010857,Beauchief and Greenhill,1.000,1
+The Moor,30,E05010862,City,1.000,1
+Cultural Industries Quarter,82,E05010862,City,1.000,1
+Devonshire Quarter,94,E05010862,City,0.989,2
+Arbourthorne,98,E05010876,Park and Arbourthorne,1.000,1
+Norfolk Park,126,E05010876,Park and Arbourthorne,0.667,3
+City Centre / Town Centre / Heart of the City,227,E05010862,City,1.000,1
+St. George's,41,E05010862,City,0.780,2
+Cathedral Quarter,99,E05010862,City,1.000,1
+Wicker,33,E05010862,City,0.848,2
+Castlegate / Victoria Quays / Riverside,58,E05010862,City,0.828,2
+Park Hill,63,E05010873,Manor Castle,1.000,1
+Saint Vincent's and Shalesmoor,90,E05010862,City,0.922,2
+Netherthorpe,124,E05010882,Walkley,1.000,1
+Kelham / Kelham Island,66,E05010862,City,1.000,1
+Neepsend,52,E05010862,City,0.596,3
+Philadelphia,35,E05010872,Hillsborough,0.657,2
+Upperthorpe,58,E05010882,Walkley,1.000,1
+Crookesmoor / Crookes Valley / Commonside,77,E05010860,Broomhill and Sharrow Vale,0.597,3
+Broomhill,101,E05010860,Broomhill and Sharrow Vale,1.000,1
+Sharrow Vale,56,E05010860,Broomhill and Sharrow Vale,0.893,2
+Hunters Bar / Botanical,79,E05010860,Broomhill and Sharrow Vale,0.962,2
+Broomhall,105,E05010860,Broomhill and Sharrow Vale,0.971,2
+Little Sheffield,27,E05010862,City,0.778,2
+Sharrow,113,E05010875,Nether Edge and Sharrow,0.956,2
+Highfield,90,E05010862,City,0.589,3
+Lowfield,62,E05010875,Nether Edge and Sharrow,0.645,3
+Heeley / Heeley Green,167,E05010870,Gleadless Valley,0.545,3
+Meersbrook,118,E05010870,Gleadless Valley,0.941,2
+Wybourn,94,E05010873,Manor Castle,0.915,2
+Manor / Manor Lodge / Manor Top,183,E05010873,Manor Castle,1.000,1
+Intake,100,E05010877,Richmond,1.000,1
+Normanton Spring,14,E05010877,Richmond,1.000,1
+Woodthorpe,109,E05010873,Manor Castle,0.560,2
+Hollinsend,21,E05010876,Park and Arbourthorne,0.762,2
+Gleadless Townend,54,E05010877,Richmond,0.463,3
+Newfield Green,37,E05010870,Gleadless Valley,0.946,2
+Gleadless / Gleadless Valley,62,E05010876,Park and Arbourthorne,0.548,2
+Charnock,44,E05010859,Birley,1.000,1
+Hemsworth,93,E05010870,Gleadless Valley,1.000,1
+Herdings,37,E05010870,Gleadless Valley,0.973,2
+Norton Lees,89,E05010871,Graves Park,0.978,2
+Norton / Norton Woodseats,37,E05010871,Graves Park,0.919,2
+Norton Hammer,41,E05010871,Graves Park,0.512,2
+Meadowhead,51,E05010871,Graves Park,0.510,2
+Millhouses,92,E05010867,Ecclesall,0.870,3
+Woodseats,142,E05010871,Graves Park,0.993,2
+Greenhill,100,E05010857,Beauchief and Greenhill,0.940,2
+Bradway,81,E05010865,Dore and Totley,1.000,1
+Base Green,56,E05010859,Birley,0.875,2
+Birley,43,E05010859,Birley,0.953,2
+Frecheville,77,E05010859,Birley,1.000,1
+Owlthorpe,23,E05010858,Beighton,1.000,1
+Mosborough,112,E05010874,Mosborough,1.000,1
+Holbrook,28,E05010874,Mosborough,1.000,1
+Westfield,65,E05010874,Mosborough,0.985,2
+Halfway,110,E05010874,Mosborough,1.000,1
+Birley Spa,60,E05010859,Birley,0.983,2
+Waterthorpe / Crystal Peaks,75,E05010874,Mosborough,0.920,2
+Hurlfield,55,E05010876,Park and Arbourthorne,1.000,1
+Sothall,71,E05010858,Beighton,1.000,1
+Beighton,109,E05010858,Beighton,1.000,1
+Hackenthorpe,151,E05010858,Beighton,0.914,2
+Woodhouse,203,E05010884,Woodhouse,1.000,1
+Richmond,115,E05010877,Richmond,1.000,1
+Littledale,63,E05010864,Darnall,1.000,1
+Handsworth,188,E05010884,Woodhouse,0.734,2
+Darnall,231,E05010864,Darnall,1.000,1
+Tinsley,105,E05010864,Darnall,1.000,1
+Attercliffe,146,E05010864,Darnall,0.911,2
+Parkwood Springs,37,E05010861,Burngreave,1.000,1
+Burngreave,86,E05010861,Burngreave,1.000,1
+Pitsmoor,57,E05010861,Burngreave,1.000,1
+Shirecliffe,81,E05010861,Burngreave,0.753,2
+Osgathorpe,41,E05010861,Burngreave,1.000,1
+Fir Vale,56,E05010861,Burngreave,1.000,1
+Page Hall,53,E05010861,Burngreave,0.981,2
+Grimesthorpe,302,E05010864,Darnall,0.834,3
+Carbrook,41,E05010864,Darnall,1.000,1
+Brightside,46,E05010878,Shiregreen and Brightside,0.978,2
+Wincobank,130,E05010878,Shiregreen and Brightside,0.785,2
+Firth Park,104,E05010868,Firth Park,0.990,2
+Sheffield Lane Top,134,E05010868,Firth Park,0.679,2
+Shiregreen,151,E05010878,Shiregreen and Brightside,1.000,1
+Longley,58,E05010868,Firth Park,1.000,1
+Southey,118,E05010868,Firth Park,0.534,2
+Wadsley Bridge,65,E05010872,Hillsborough,0.508,2
+Birley Carr,25,E05010879,Southey,0.880,2
+Winn Gardens,10,E05010872,Hillsborough,1.000,1
+Foxhill,97,E05010879,Southey,0.938,3
+Parson Cross,90,E05010879,Southey,0.667,2
+Colley,145,E05010879,Southey,0.552,2
+Ecclesfield,107,E05010866,East Ecclesfield,1.000,1
+Ellesmere,29,E05010861,Burngreave,1.000,1
+Chapeltown,196,E05010866,East Ecclesfield,0.913,2
+Burncross,52,E05010883,West Ecclesfield,1.000,1
+High Green,194,E05010883,West Ecclesfield,0.918,2
+Grenoside,87,E05010883,West Ecclesfield,0.989,2
+Owlerton,38,E05010872,Hillsborough,1.000,1
+Walkley,127,E05010882,Walkley,1.000,1
+Hillsborough,205,E05010872,Hillsborough,0.722,2
+Malin Bridge,39,E05010872,Hillsborough,0.744,3
+Loxley / Loxley Valley,50,E05010880,Stannington,1.000,1
+Wisewood,76,E05010872,Hillsborough,1.000,1
+Wadsley,76,E05010872,Hillsborough,1.000,1
+Middlewood,43,E05010880,Stannington,1.000,1
+Oughtibridge,71,E05016246,Stocksbridge and Upper Don,0.986,2
+Firshill,23,E05010861,Burngreave,1.000,1
+Hyde Park,30,E05010873,Manor Castle,0.967,2
+Worral,31,E05010880,Stannington,0.968,2
+Norwood,24,E05010868,Firth Park,0.708,2
+Dungworth,4,E05010880,Stannington,1.000,1
+Hill Top,7,E05010880,Stannington,1.000,1
+Rivelin / Rivelin Valley,64,E05010880,Stannington,0.578,4
+Deepcar,139,E05016246,Stocksbridge and Upper Don,1.000,1
+Wharncliffe Side,43,E05016246,Stocksbridge and Upper Don,1.000,1
+Midhopestones,5,E05016246,Stocksbridge and Upper Don,1.000,1
+Stocksbridge,166,E05016246,Stocksbridge and Upper Don,1.000,1
+Ewden and Bolsterstone,14,E05016246,Stocksbridge and Upper Don,1.000,1
+Bradfield / High Bradfield / Low Bradfield / Rural West,28,E05010880,Stannington,0.893,2
+Stannington East and Deer Park,120,E05010880,Stannington,1.000,1
+Stannington West,84,E05010880,Stannington,1.000,1
+Crookes,163,E05010863,Crookes and Crosspool,0.945,3
+Tapton,69,E05010863,Crookes and Crosspool,0.565,3
+Crosspool,84,E05010863,Crookes and Crosspool,0.976,2
+Endcliffe,55,E05010869,Fulwood,0.636,3
+Banner Cross,54,E05010867,Ecclesall,0.907,2
+Greystones,59,E05010867,Ecclesall,1.000,1
+High Storrs,38,E05010867,Ecclesall,1.000,1
+Bents Green,41,E05010867,Ecclesall,0.951,2
+Nether Edge,154,E05010875,Nether Edge and Sharrow,0.987,2
+Brincliffe,33,E05010875,Nether Edge and Sharrow,0.909,2
+Carterknowle / Carter Knowle,84,E05010867,Ecclesall,0.786,2
+Ecclesall,53,E05010867,Ecclesall,1.000,1
+Parkhead,21,E05010865,Dore and Totley,0.905,2
+Beauchief,53,E05010857,Beauchief and Greenhill,1.000,1
+Whirlow,46,E05010865,Dore and Totley,1.000,1
+Totley,162,E05010865,Dore and Totley,1.000,1
+Dore,107,E05010865,Dore and Totley,1.000,1
+Ringinglow,9,E05010865,Dore and Totley,0.556,2
+Ranmoor,25,E05010869,Fulwood,1.000,1
+Nether Green / Hangingwater,67,E05010869,Fulwood,1.000,1
+Sandygate,76,E05010869,Fulwood,0.658,2
+Lodge Moor / Redmires,88,E05010869,Fulwood,1.000,1
+Fulwood,77,E05010869,Fulwood,1.000,1

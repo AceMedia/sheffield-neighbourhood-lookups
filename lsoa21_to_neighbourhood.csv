@@ -1,0 +1,344 @@
+lsoa21cd,lsoa21nm,neighbourhood_by_centroid,neighbourhood_by_postcodes,postcodes,postcodes_in_best_fit,share_in_best_fit,neighbourhoods_touched,centroid_latitude,centroid_longitude
+E01007823,Sheffield 069A,Greenhill,Greenhill,34,31,0.912,2,53.327999,-1.485531
+E01007824,Sheffield 066A,Greenhill,Greenhill,19,19,1.000,1,53.331072,-1.491154
+E01007825,Sheffield 066B,Beauchief,Beauchief,28,28,1.000,1,53.337770,-1.499107
+E01007826,Sheffield 066C,Greenhill,Greenhill,23,21,0.913,3,53.327025,-1.492674
+E01007827,Sheffield 064A,Norton Lees,Norton Lees,32,29,0.906,3,53.342222,-1.468468
+E01007828,Sheffield 059A,Woodseats,Woodseats,31,31,1.000,1,53.343613,-1.483973
+E01007829,Sheffield 059B,Woodseats,Woodseats,31,21,0.677,2,53.347954,-1.485707
+E01007830,Sheffield 064B,Norton Lees,Norton Lees,27,25,0.926,2,53.346400,-1.470551
+E01007831,Sheffield 059C,Woodseats,Woodseats,33,33,1.000,1,53.340818,-1.482955
+E01007832,Sheffield 059D,Woodseats,Woodseats,23,16,0.696,2,53.342265,-1.475865
+E01007833,Sheffield 064C,Meadowhead,Meadowhead,28,25,0.893,2,53.330873,-1.473378
+E01007834,Sheffield 066D,Beauchief,Beauchief,27,12,0.444,4,53.336543,-1.487345
+E01007835,Sheffield 062A,Charnock,Charnock,18,18,1.000,1,53.340557,-1.427546
+E01007836,Sheffield 062B,Charnock,Charnock,23,17,0.739,2,53.339975,-1.419764
+E01007838,Sheffield 076A,Frecheville,Frecheville,23,22,0.957,2,53.350202,-1.398339
+E01007839,Sheffield 076B,Frecheville,Frecheville,27,24,0.889,2,53.350801,-1.403978
+E01007841,Sheffield 076C,Frecheville,Frecheville,26,14,0.538,3,53.347681,-1.407496
+E01007842,Sheffield 076D,Birley,Birley,27,22,0.815,3,53.343845,-1.399629
+E01007843,Sheffield 062C,Base Green,Base Green,26,25,0.962,2,53.346151,-1.415864
+E01007846,Sheffield 062D,Charnock,Charnock,23,9,0.391,3,53.343608,-1.423487
+E01007847,Sheffield 014A,Wincobank,Wincobank,25,25,1.000,1,53.423311,-1.424329
+E01007848,Sheffield 013A,Firth Park,Wincobank,31,18,0.581,2,53.418395,-1.438678
+E01007849,Sheffield 010A,Firth Park,Firth Park,40,30,0.750,2,53.422952,-1.444328
+E01007850,Sheffield 014B,Wincobank,Wincobank,25,25,1.000,1,53.419276,-1.428641
+E01007851,Sheffield 013B,Firth Park,Firth Park,18,14,0.778,2,53.416711,-1.443666
+E01007852,Sheffield 014C,Wincobank,Wincobank,43,36,0.837,2,53.420560,-1.419327
+E01007853,Sheffield 014D,Wincobank,Wincobank,29,25,0.862,2,53.414803,-1.429825
+E01007854,Sheffield 014E,Brightside,Brightside,35,35,1.000,1,53.413869,-1.423011
+E01007855,Sheffield 014F,Grimesthorpe,Grimesthorpe,32,31,0.969,2,53.408964,-1.432410
+E01007856,Sheffield 007A,Shiregreen,Shiregreen,19,19,1.000,1,53.432871,-1.436956
+E01007857,Sheffield 010B,Shiregreen,Shiregreen,25,25,1.000,1,53.428695,-1.442607
+E01007858,Sheffield 038A,Ranmoor,Ranmoor,40,17,0.425,4,53.371053,-1.523347
+E01007861,Sheffield 038B,Sandygate,Sandygate,49,28,0.571,3,53.369610,-1.533518
+E01007862,Sheffield 038C,Endcliffe,Endcliffe,49,26,0.531,3,53.372336,-1.509407
+E01007863,Sheffield 036C,Endcliffe,Endcliffe,28,15,0.536,3,53.369863,-1.502047
+E01007864,Sheffield 036D,Hunters Bar / Botanical,Sharrow Vale,19,11,0.579,3,53.369676,-1.494009
+E01007865,Sheffield 038D,Nether Green / Hangingwater,Nether Green / Hangingwater,35,35,1.000,1,53.367364,-1.525742
+E01007866,Sheffield 030A,Crookesmoor / Crookes Valley / Commonside,Crookesmoor / Crookes Valley / Commonside,63,21,0.333,6,53.381662,-1.498843
+E01007867,Sheffield 030B,Broomhill,Broomhill,38,35,0.921,4,53.378520,-1.500773
+E01007868,Sheffield 030C,Broomhill,Tapton,30,17,0.567,2,53.378162,-1.507388
+E01007869,Sheffield 020A,Pitsmoor,Pitsmoor,24,14,0.583,4,53.401204,-1.459178
+E01007870,Sheffield 019A,Pitsmoor,Pitsmoor,39,23,0.590,4,53.399395,-1.466494
+E01007871,Sheffield 019B,Firshill,Firshill,33,19,0.576,3,53.404314,-1.470619
+E01007872,Sheffield 020B,,Osgathorpe,28,15,0.536,4,53.403368,-1.457298
+E01007873,Sheffield 020C,Osgathorpe,Osgathorpe,32,15,0.469,6,53.403177,-1.450841
+E01007874,Sheffield 022A,Burngreave,Burngreave,33,26,0.788,2,53.396010,-1.456521
+E01007875,Sheffield 022B,Burngreave,Burngreave,36,18,0.500,3,53.394810,-1.464825
+E01007878,Sheffield 075A,Wybourn,Wybourn,28,28,1.000,1,53.377104,-1.443776
+E01007879,Sheffield 075B,Park Hill,Park Hill,40,30,0.750,3,53.376677,-1.453693
+E01007881,Sheffield 075C,Manor / Manor Lodge / Manor Top,Manor / Manor Lodge / Manor Top,27,11,0.407,3,53.372458,-1.441183
+E01007882,Sheffield 075D,Norfolk Park,Norfolk Park,26,21,0.808,2,53.373684,-1.447638
+E01007883,Sheffield 027A,Darnall,Darnall,60,30,0.500,4,53.387864,-1.425029
+E01007885,Sheffield 075E,Hyde Park,Hyde Park,44,22,0.500,4,53.382226,-1.448292
+E01007886,Sheffield 075F,Wybourn,Wybourn,29,28,0.966,2,53.379213,-1.439728
+E01007887,Sheffield 004A,Chapeltown,Chapeltown,26,19,0.731,3,53.464401,-1.481625
+E01007888,Sheffield 003A,High Green,High Green,19,13,0.684,2,53.465895,-1.487904
+E01007889,Sheffield 004B,High Green,High Green,57,35,0.614,2,53.469483,-1.472822
+E01007890,Sheffield 004C,Chapeltown,Chapeltown,32,32,1.000,1,53.464502,-1.475046
+E01007891,Sheffield 004D,Chapeltown,Chapeltown,28,27,0.964,2,53.457210,-1.463978
+E01007892,Sheffield 003B,High Green,High Green,28,28,1.000,1,53.471707,-1.497295
+E01007893,Sheffield 003C,Burncross,Burncross,23,23,1.000,1,53.461466,-1.489317
+E01007894,Sheffield 004E,Chapeltown,Chapeltown,31,31,1.000,1,53.463557,-1.465251
+E01007895,Sheffield 004F,Chapeltown,Chapeltown,32,32,1.000,1,53.459766,-1.475497
+E01007896,Sheffield 004G,Chapeltown,Chapeltown,21,21,1.000,1,53.457571,-1.470783
+E01007897,Sheffield 005A,Burncross,Burncross,26,17,0.654,2,53.459522,-1.483550
+E01007898,Sheffield 003D,High Green,High Green,26,26,1.000,1,53.476344,-1.489015
+E01007899,Sheffield 003E,High Green,High Green,25,25,1.000,1,53.474209,-1.498553
+E01007900,Sheffield 003F,High Green,High Green,36,36,1.000,1,53.471726,-1.490301
+E01007901,Sheffield 003G,High Green,High Green,27,27,1.000,1,53.468912,-1.484532
+E01007902,Sheffield 027B,Darnall,Darnall,46,37,0.804,2,53.390874,-1.411330
+E01007903,Sheffield 018A,Tinsley,Tinsley,35,34,0.971,2,53.410812,-1.391386
+E01007904,Sheffield 018B,Darnall,Darnall,81,30,0.370,4,53.393278,-1.415951
+E01007905,Sheffield 027C,Darnall,Darnall,36,36,1.000,1,53.390033,-1.421946
+E01007906,Sheffield 027D,Darnall,Darnall,35,35,1.000,1,53.387594,-1.416260
+E01007907,Sheffield 032A,Darnall,Darnall,34,34,1.000,1,53.384043,-1.405416
+E01007908,Sheffield 032B,Darnall,Darnall,19,19,1.000,1,53.381119,-1.398483
+E01007909,Sheffield 032C,Handsworth,Handsworth,44,41,0.932,2,53.376384,-1.390435
+E01007910,Sheffield 037A,Handsworth,Handsworth,30,21,0.700,3,53.373652,-1.399284
+E01007911,Sheffield 032D,Handsworth,Handsworth,29,29,1.000,1,53.373133,-1.376795
+E01007912,Sheffield 037B,Handsworth,Handsworth,24,24,1.000,1,53.371781,-1.393727
+E01007913,Sheffield 018C,Tinsley,Tinsley,47,33,0.702,2,53.414548,-1.398949
+E01007914,Sheffield 018D,Tinsley,Tinsley,19,19,1.000,1,53.414723,-1.396049
+E01007915,Sheffield 071A,Bradway,Bradway,30,28,0.933,2,53.317572,-1.518593
+E01007916,Sheffield 069B,Lowedges / Low Edges,Lowedges / Low Edges,30,30,1.000,1,53.322272,-1.485893
+E01007917,Sheffield 071B,Bradway,Bradway,39,23,0.590,3,53.320408,-1.500356
+E01007918,Sheffield 071C,Totley,Totley,40,39,0.975,2,53.322772,-1.524969
+E01007919,Sheffield 069C,Lowedges / Low Edges,Lowedges / Low Edges,29,28,0.966,2,53.321485,-1.491718
+E01007920,Sheffield 068A,Dore,Dore,42,32,0.762,2,53.326570,-1.528977
+E01007921,Sheffield 068B,Dore,Dore,43,37,0.860,2,53.324208,-1.541271
+E01007922,Sheffield 071D,Bradway,Bradway,26,26,1.000,1,53.320399,-1.514169
+E01007923,Sheffield 068C,Totley,Totley,37,37,1.000,1,53.318561,-1.532912
+E01007924,Sheffield 071E,Totley,Totley,26,23,0.885,2,53.313987,-1.528370
+E01007925,Sheffield 068D,Totley,Totley,38,38,1.000,1,53.313323,-1.536985
+E01007926,Sheffield 068E,Dore,Dore,49,36,0.735,4,53.330101,-1.544495
+E01007927,Sheffield 055A,Parkhead,Parkhead,29,19,0.655,3,53.348985,-1.524042
+E01007928,Sheffield 055B,Ecclesall,Ecclesall,31,22,0.710,4,53.353924,-1.517950
+E01007929,Sheffield 055C,Millhouses,Millhouses,41,35,0.854,2,53.347485,-1.499142
+E01007930,Sheffield 055D,Millhouses,Millhouses,32,21,0.656,2,53.347922,-1.509659
+E01007931,Sheffield 047A,Ecclesall,Ecclesall,23,10,0.435,3,53.352997,-1.507536
+E01007932,Sheffield 055E,Millhouses,Millhouses,30,17,0.567,3,53.341495,-1.505793
+E01007933,Sheffield 068F,Whirlow,Whirlow,41,41,1.000,1,53.341804,-1.524409
+E01007934,Sheffield 047B,Greystones,Greystones,21,20,0.952,2,53.364729,-1.516075
+E01007935,Sheffield 047C,Greystones,Greystones,17,15,0.882,3,53.365972,-1.509685
+E01007936,Sheffield 047D,Banner Cross,Banner Cross,51,40,0.784,3,53.361994,-1.510195
+E01007937,Sheffield 047E,Greystones,Greystones,29,13,0.448,3,53.360846,-1.513913
+E01007938,Sheffield 047F,High Storrs,High Storrs,21,18,0.857,2,53.360300,-1.519163
+E01007939,Sheffield 055F,Bents Green,Bents Green,35,30,0.857,3,53.356193,-1.529486
+E01007940,Sheffield 022E,Page Hall,Page Hall,27,25,0.926,2,53.410465,-1.443251
+E01007941,Sheffield 015A,Longley,Longley,28,14,0.500,4,53.412971,-1.464383
+E01007942,Sheffield 020D,Fir Vale,Fir Vale,21,15,0.714,2,53.408809,-1.451785
+E01007943,Sheffield 019C,Shirecliffe,Shirecliffe,34,28,0.824,2,53.409819,-1.470888
+E01007945,Sheffield 015B,Longley,Southey,38,14,0.368,3,53.415456,-1.471417
+E01007946,Sheffield 015C,Longley,Longley,30,19,0.633,2,53.418610,-1.472288
+E01007947,Sheffield 013C,Longley,Firth Park,26,14,0.538,2,53.414724,-1.456864
+E01007948,Sheffield 013D,Firth Park,Firth Park,25,23,0.920,2,53.417107,-1.451768
+E01007949,Sheffield 020E,Fir Vale,Fir Vale,17,15,0.882,2,53.412399,-1.450367
+E01007950,Sheffield 015D,Southey,Southey,24,22,0.917,2,53.414879,-1.479788
+E01007951,Sheffield 029A,Tapton,Tapton,31,15,0.484,3,53.379967,-1.513083
+E01007952,Sheffield 033A,Crosspool,Crosspool,32,27,0.844,2,53.379321,-1.529350
+E01007953,Sheffield 033B,Sandygate,Sandygate,40,24,0.600,4,53.376225,-1.541847
+E01007954,Sheffield 033C,Crosspool,Crosspool,29,24,0.828,2,53.377220,-1.525206
+E01007955,Sheffield 041A,Lodge Moor / Redmires,Lodge Moor / Redmires,22,10,0.455,3,53.371475,-1.544714
+E01007956,Sheffield 041B,Lodge Moor / Redmires,Lodge Moor / Redmires,68,44,0.647,5,53.370791,-1.566355
+E01007957,Sheffield 041C,Lodge Moor / Redmires,Lodge Moor / Redmires,24,20,0.833,2,53.369901,-1.553149
+E01007958,Sheffield 041D,Fulwood,Fulwood,28,27,0.964,2,53.366414,-1.545242
+E01007959,Sheffield 041E,Fulwood,Fulwood,24,24,1.000,1,53.364716,-1.550936
+E01007960,Sheffield 029B,Crookes,Crookes,22,22,1.000,1,53.383863,-1.511283
+E01007961,Sheffield 033D,Crosspool,Crosspool,43,20,0.465,4,53.381485,-1.520587
+E01007962,Sheffield 029C,Crookes,Crookes,24,20,0.833,2,53.381894,-1.506515
+E01007963,Sheffield 045A,Richmond,Richmond,36,30,0.833,3,53.361416,-1.401498
+E01007964,Sheffield 049A,Woodhouse,Woodhouse,34,34,1.000,1,53.360627,-1.370372
+E01007965,Sheffield 044A,Woodhouse,Woodhouse,28,28,1.000,1,53.362585,-1.362254
+E01007966,Sheffield 049B,Woodhouse,Woodhouse,31,14,0.452,3,53.358812,-1.386891
+E01007967,Sheffield 045B,Richmond,Richmond,37,37,1.000,1,53.363484,-1.394871
+E01007968,Sheffield 049C,Woodhouse,Woodhouse,29,29,1.000,1,53.359573,-1.381151
+E01007969,Sheffield 044B,Woodhouse,Woodhouse,37,37,1.000,1,53.357003,-1.362177
+E01007970,Sheffield 049D,Woodhouse,Woodhouse,29,29,1.000,1,53.356913,-1.371710
+E01007971,Sheffield 037C,Handsworth,Handsworth,28,28,1.000,1,53.370420,-1.377559
+E01007972,Sheffield 044C,Handsworth,Handsworth,23,16,0.696,2,53.366812,-1.368361
+E01007973,Sheffield 037D,Handsworth,Handsworth,29,29,1.000,1,53.368945,-1.389445
+E01007974,Sheffield 044D,Woodhouse,Woodhouse,25,25,1.000,1,53.363154,-1.353316
+E01007975,Sheffield 051A,Heeley / Heeley Green,Heeley / Heeley Green,49,47,0.959,2,53.359944,-1.466439
+E01007976,Sheffield 051B,Heeley / Heeley Green,Heeley / Heeley Green,30,22,0.733,2,53.357200,-1.461621
+E01007977,Sheffield 051C,Newfield Green,Newfield Green,24,16,0.667,2,53.356581,-1.454474
+E01007978,Sheffield 053A,Meersbrook,Meersbrook,40,23,0.575,3,53.357542,-1.471938
+E01007979,Sheffield 051D,Newfield Green,Newfield Green,27,21,0.778,2,53.352472,-1.445602
+E01007980,Sheffield 053B,Meersbrook,Meersbrook,27,27,1.000,1,53.355359,-1.467771
+E01007981,Sheffield 053C,Meersbrook,Meersbrook,30,27,0.900,3,53.354812,-1.477297
+E01007982,Sheffield 054A,Gleadless / Gleadless Valley,Gleadless / Gleadless Valley,39,35,0.897,2,53.350490,-1.437664
+E01007983,Sheffield 053D,Meersbrook,Norton Hammer,38,21,0.553,3,53.351430,-1.480533
+E01007984,Sheffield 064D,Norton Lees,Norton Lees,20,18,0.900,2,53.350380,-1.465019
+E01007985,Sheffield 053E,Meersbrook,Meersbrook,27,17,0.630,2,53.350830,-1.474709
+E01007986,Sheffield 059E,Woodseats,Woodseats,26,26,1.000,1,53.346485,-1.478619
+E01007987,Sheffield 016A,Wadsley,Wadsley,18,18,1.000,1,53.412938,-1.510025
+E01007988,Sheffield 016B,Wadsley,Wadsley,19,14,0.737,2,53.413183,-1.516471
+E01007989,Sheffield 016C,Hillsborough,Hillsborough,24,13,0.542,2,53.410082,-1.506168
+E01007990,Sheffield 021A,Wisewood,Wisewood,24,24,1.000,1,53.405822,-1.522955
+E01007991,Sheffield 016D,Wadsley,Wadsley,29,25,0.862,2,53.409295,-1.513537
+E01007992,Sheffield 021B,Hillsborough,Hillsborough,31,28,0.903,2,53.406543,-1.507354
+E01007993,Sheffield 021C,Wisewood,Wisewood,26,26,1.000,1,53.405419,-1.516144
+E01007994,Sheffield 021D,Malin Bridge,Malin Bridge,20,11,0.550,3,53.403038,-1.509853
+E01007995,Sheffield 017A,Hillsborough,Hillsborough,34,30,0.882,2,53.403126,-1.505638
+E01007996,Sheffield 021E,Malin Bridge,Malin Bridge,34,15,0.441,3,53.401533,-1.514713
+E01007997,Sheffield 025A,Stannington East and Deer Park,Stannington East and Deer Park,23,23,1.000,1,53.396401,-1.526388
+E01007998,Sheffield 025B,Stannington East and Deer Park,Stannington East and Deer Park,30,30,1.000,1,53.394033,-1.527089
+E01007999,Sheffield 045C,Intake,Intake,15,15,1.000,1,53.356285,-1.406702
+E01008000,Sheffield 052A,Intake,Intake,37,37,1.000,1,53.357438,-1.421126
+E01008001,Sheffield 052B,Intake,Intake,30,20,0.667,4,53.354131,-1.415114
+E01008002,Sheffield 054B,Gleadless / Gleadless Valley,Gleadless / Gleadless Valley,31,17,0.548,3,53.352193,-1.430934
+E01008003,Sheffield 054C,Hurlfield,Hurlfield,23,13,0.565,3,53.355812,-1.426783
+E01008004,Sheffield 052C,Intake,Intake,26,16,0.615,2,53.359144,-1.415017
+E01008005,Sheffield 052D,Gleadless Townend,Gleadless Townend,30,17,0.567,4,53.349981,-1.422099
+E01008006,Sheffield 054D,Gleadless Townend,Gleadless Townend,33,25,0.758,4,53.347306,-1.426837
+E01008007,Sheffield 060A,Herdings,Herdings,35,30,0.857,3,53.344398,-1.436052
+E01008008,Sheffield 045D,Richmond,Richmond,29,29,1.000,1,53.365824,-1.406093
+E01008009,Sheffield 045E,Richmond,Woodthorpe,22,12,0.545,2,53.364255,-1.410881
+E01008010,Sheffield 052E,Woodthorpe,Woodthorpe,25,25,1.000,1,53.362461,-1.415854
+E01008011,Sheffield 039A,Woodthorpe,Woodthorpe,39,24,0.615,2,53.368165,-1.417615
+E01008012,Sheffield 039B,Manor / Manor Lodge / Manor Top,Manor / Manor Lodge / Manor Top,45,45,1.000,1,53.367094,-1.429125
+E01008013,Sheffield 039C,Woodthorpe,Manor / Manor Lodge / Manor Top,44,23,0.523,3,53.363992,-1.424886
+E01008014,Sheffield 032E,Littledale,Littledale,29,29,1.000,1,53.381937,-1.413186
+E01008015,Sheffield 039D,Manor / Manor Lodge / Manor Top,Manor / Manor Lodge / Manor Top,34,31,0.912,2,53.375348,-1.431689
+E01008016,Sheffield 032F,Littledale,Littledale,27,27,1.000,1,53.378924,-1.418985
+E01008017,Sheffield 039E,Woodthorpe,Woodthorpe,37,20,0.541,3,53.372190,-1.414292
+E01008018,Sheffield 039F,Manor / Manor Lodge / Manor Top,Manor / Manor Lodge / Manor Top,44,44,1.000,1,53.373412,-1.424963
+E01008019,Sheffield 065A,Westfield,Westfield,45,32,0.711,3,53.329065,-1.348216
+E01008020,Sheffield 065B,Waterthorpe / Crystal Peaks,Waterthorpe / Crystal Peaks,20,13,0.650,2,53.334456,-1.355889
+E01008021,Sheffield 072A,Mosborough,Mosborough,29,25,0.862,3,53.332031,-1.378101
+E01008022,Sheffield 065C,Westfield,Westfield,23,20,0.870,2,53.332325,-1.351234
+E01008023,Sheffield 072B,Halfway,Halfway,42,42,1.000,1,53.320656,-1.343077
+E01008024,Sheffield 072C,Mosborough,Mosborough,38,32,0.842,3,53.328953,-1.363124
+E01008025,Sheffield 072D,Mosborough,Mosborough,43,43,1.000,1,53.324159,-1.365339
+E01008027,Sheffield 065D,Halfway,Halfway,27,21,0.778,2,53.325370,-1.352313
+E01008028,Sheffield 056A,Beighton,Beighton,26,26,1.000,1,53.350916,-1.341380
+E01008029,Sheffield 056B,Hackenthorpe,Hackenthorpe,30,30,1.000,1,53.348169,-1.367078
+E01008030,Sheffield 063A,Beighton,Beighton,38,28,0.737,2,53.342962,-1.337478
+E01008031,Sheffield 061A,Hackenthorpe,Hackenthorpe,35,35,1.000,1,53.346359,-1.373841
+E01008032,Sheffield 056C,Beighton,Beighton,19,19,1.000,1,53.347457,-1.341393
+E01008033,Sheffield 061B,Hackenthorpe,Hackenthorpe,29,24,0.828,3,53.343078,-1.370120
+E01008034,Sheffield 056D,Beighton,Beighton,35,26,0.743,2,53.347269,-1.347837
+E01008035,Sheffield 063B,Sothall,Sothall,21,20,0.952,2,53.339696,-1.330997
+E01008036,Sheffield 063C,Sothall,Sothall,20,20,1.000,1,53.340535,-1.334807
+E01008037,Sheffield 065E,Waterthorpe / Crystal Peaks,Waterthorpe / Crystal Peaks,28,28,1.000,1,53.339051,-1.353951
+E01008038,Sheffield 061C,Hackenthorpe,Hackenthorpe,42,42,1.000,1,53.341021,-1.382435
+E01008039,Sheffield 065F,Waterthorpe / Crystal Peaks,Waterthorpe / Crystal Peaks,22,12,0.545,3,53.337918,-1.346955
+E01008040,Sheffield 061D,Owlthorpe,Owlthorpe,26,19,0.731,2,53.339453,-1.367213
+E01008041,Sheffield 063D,Sothall,Holbrook,54,27,0.500,3,53.336641,-1.335905
+E01008042,Sheffield 050A,Nether Edge,Nether Edge,35,24,0.686,3,53.357422,-1.485228
+E01008043,Sheffield 046A,Carterknowle / Carter Knowle,Carterknowle / Carter Knowle,31,15,0.484,3,53.355273,-1.497258
+E01008044,Sheffield 046B,Carterknowle / Carter Knowle,Carterknowle / Carter Knowle,35,28,0.800,3,53.355544,-1.503028
+E01008045,Sheffield 050B,Carterknowle / Carter Knowle,Nether Edge,20,10,0.500,2,53.355113,-1.489386
+E01008046,Sheffield 050C,Carterknowle / Carter Knowle,Carterknowle / Carter Knowle,28,15,0.536,3,53.352538,-1.488127
+E01008047,Sheffield 046C,Sharrow Vale,Sharrow Vale,31,17,0.548,2,53.366885,-1.496275
+E01008048,Sheffield 046D,Hunters Bar / Botanical,Hunters Bar / Botanical,30,16,0.533,3,53.365605,-1.501350
+E01008049,Sheffield 050D,Nether Edge,Nether Edge,37,23,0.622,4,53.364887,-1.492534
+E01008050,Sheffield 046E,Hunters Bar / Botanical,Hunters Bar / Botanical,26,16,0.615,3,53.364680,-1.504784
+E01008051,Sheffield 050E,Nether Edge,Nether Edge,23,23,1.000,1,53.360874,-1.483986
+E01008052,Sheffield 050F,Nether Edge,Nether Edge,33,32,0.970,2,53.359837,-1.491067
+E01008053,Sheffield 006A,Colley,Colley,19,19,1.000,1,53.433369,-1.463369
+E01008054,Sheffield 007B,Shiregreen,Shiregreen,22,22,1.000,1,53.432877,-1.444352
+E01008055,Sheffield 007C,Shiregreen,Shiregreen,27,27,1.000,1,53.436558,-1.444105
+E01008056,Sheffield 006B,Colley,Colley,20,20,1.000,1,53.431607,-1.468230
+E01008057,Sheffield 007D,Shiregreen,Shiregreen,26,26,1.000,1,53.434449,-1.450613
+E01008058,Sheffield 006C,Colley,Colley,32,32,1.000,1,53.435565,-1.462047
+E01008059,Sheffield 010C,Shiregreen,Shiregreen,31,16,0.516,2,53.428799,-1.448411
+E01008060,Sheffield 010D,Sheffield Lane Top,Sheffield Lane Top,24,18,0.750,2,53.427816,-1.453583
+E01008061,Sheffield 011A,Sheffield Lane Top,Sheffield Lane Top,29,28,0.966,2,53.424402,-1.457424
+E01008062,Sheffield 013E,Sheffield Lane Top,Sheffield Lane Top,31,22,0.710,2,53.421583,-1.450438
+E01008063,Sheffield 011B,Sheffield Lane Top,Sheffield Lane Top,27,26,0.963,2,53.421647,-1.461131
+E01008064,Sheffield 028A,Crookes,Crookes,28,28,1.000,1,53.385450,-1.505450
+E01008065,Sheffield 026A,Upperthorpe,Netherthorpe,51,27,0.529,3,53.387783,-1.485287
+E01008066,Sheffield 028B,Crookesmoor / Crookes Valley / Commonside,Crookesmoor / Crookes Valley / Commonside,24,20,0.833,2,53.386049,-1.497298
+E01008067,Sheffield 030D,Crookesmoor / Crookes Valley / Commonside,Crookesmoor / Crookes Valley / Commonside,19,18,0.947,2,53.384788,-1.495116
+E01008068,Sheffield 026B,Netherthorpe,Netherthorpe,36,34,0.944,2,53.383521,-1.483509
+E01008069,Sheffield 028C,Crookes,Crookes,23,20,0.870,2,53.384901,-1.501341
+E01008072,Sheffield 026C,Upperthorpe,Upperthorpe,45,21,0.467,3,53.390392,-1.488506
+E01008073,Sheffield 030E,Crookesmoor / Crookes Valley / Commonside,Crookesmoor / Crookes Valley / Commonside,31,14,0.452,3,53.388300,-1.493904
+E01008074,Sheffield 028D,Crookes,Crookes,19,19,1.000,1,53.388445,-1.503658
+E01008075,Sheffield 060B,Hemsworth,Hemsworth,30,30,1.000,1,53.346850,-1.446476
+E01008076,Sheffield 060C,Hemsworth,Hemsworth,26,25,0.962,2,53.342321,-1.445792
+E01008077,Sheffield 060D,Hemsworth,Hemsworth,29,28,0.966,2,53.339083,-1.446923
+E01008078,Sheffield 064E,Norton / Norton Woodseats,Norton / Norton Woodseats,35,25,0.714,2,53.337984,-1.456458
+E01008079,Sheffield 064F,Meadowhead,Meadowhead,20,9,0.450,4,53.331312,-1.464355
+E01008080,Sheffield 069D,Greenhill,Greenhill,28,17,0.607,3,53.328096,-1.479314
+E01008081,Sheffield 070A,Jordanthorpe,Jordanthorpe,21,19,0.905,2,53.323101,-1.460869
+E01008082,Sheffield 070B,Jordanthorpe,Jordanthorpe,27,16,0.593,3,53.323835,-1.465221
+E01008083,Sheffield 070C,Lowedges / Low Edges,Lowedges / Low Edges,22,22,1.000,1,53.322180,-1.478650
+E01008084,Sheffield 070D,Batemoor,Batemoor,22,19,0.864,2,53.320131,-1.469947
+E01008085,Sheffield 009A,Foxhill,Foxhill,22,22,1.000,1,53.431275,-1.495721
+E01008086,Sheffield 009B,Foxhill,Foxhill,34,34,1.000,1,53.427509,-1.498964
+E01008087,Sheffield 012A,Birley Carr,Foxhill,34,17,0.500,2,53.422976,-1.499310
+E01008088,Sheffield 012B,Foxhill,Foxhill,25,15,0.600,4,53.422126,-1.495399
+E01008089,Sheffield 017B,Winn Gardens,Wadsley Bridge,34,11,0.324,5,53.417814,-1.509968
+E01008090,Sheffield 012C,Southey,Southey,24,15,0.625,2,53.420292,-1.489587
+E01008091,Sheffield 017C,Wadsley Bridge,Wadsley Bridge,42,26,0.619,4,53.413219,-1.501073
+E01008092,Sheffield 012D,Wadsley Bridge,Wadsley Bridge,22,13,0.591,3,53.415226,-1.490728
+E01008093,Sheffield 017D,Owlerton,Hillsborough,52,27,0.519,3,53.404403,-1.498886
+E01008094,Sheffield 019D,Shirecliffe,Shirecliffe,26,23,0.885,3,53.411051,-1.479887
+E01008095,Sheffield 043A,Norfolk Park,Norfolk Park,43,43,1.000,1,53.367945,-1.452598
+E01008096,Sheffield 043B,Norfolk Park,Norfolk Park,60,32,0.533,5,53.364980,-1.455957
+E01008097,Sheffield 043C,Arbourthorne,Arbourthorne,29,25,0.862,2,53.364020,-1.439095
+E01008098,Sheffield 048A,Arbourthorne,Arbourthorne,24,23,0.958,2,53.360887,-1.433551
+E01008099,Sheffield 051E,Heeley / Heeley Green,Heeley / Heeley Green,25,23,0.920,2,53.364142,-1.464452
+E01008100,Sheffield 048B,Arbourthorne,Arbourthorne,24,20,0.833,3,53.360839,-1.447532
+E01008101,Sheffield 043D,Heeley / Heeley Green,Heeley / Heeley Green,22,22,1.000,1,53.360462,-1.455650
+E01008102,Sheffield 048C,Arbourthorne,Arbourthorne,30,23,0.767,2,53.359786,-1.438223
+E01008103,Sheffield 048D,Hurlfield,Hurlfield,21,18,0.857,2,53.356751,-1.442057
+E01008104,Sheffield 036E,Broomhall,Broomhall,35,32,0.914,3,53.374928,-1.489950
+E01008105,Sheffield 040A,Sharrow,Sharrow,40,24,0.600,4,53.369508,-1.477372
+E01008107,Sheffield 040C,Sharrow,Sharrow,20,20,1.000,1,53.368212,-1.481838
+E01008108,Sheffield 042A,Lowfield,Lowfield,44,35,0.795,4,53.367569,-1.470383
+E01008109,Sheffield 042B,Highfield,Highfield,57,36,0.632,5,53.370319,-1.473470
+E01008111,Sheffield 040D,Sharrow Vale,Sharrow Vale,26,17,0.654,3,53.368093,-1.487124
+E01008112,Sheffield 042D,Lowfield,Lowfield,43,19,0.442,4,53.363486,-1.476997
+E01008113,Sheffield 042E,Nether Edge,Nether Edge,27,21,0.778,2,53.362931,-1.480131
+E01008114,Sheffield 074A,Broomhall,Devonshire Quarter,77,33,0.429,4,53.376712,-1.479853
+E01008115,Sheffield 074B,Broomhall,Broomhall,23,22,0.957,2,53.377321,-1.485960
+E01008116,Sheffield 009C,Parson Cross,Parson Cross,21,17,0.810,2,53.429867,-1.488015
+E01008117,Sheffield 009D,Colley,Colley,28,26,0.929,2,53.431669,-1.480331
+E01008118,Sheffield 009E,Parson Cross,Parson Cross,25,23,0.920,2,53.424751,-1.486234
+E01008119,Sheffield 009F,Colley,Colley,19,18,0.947,2,53.429504,-1.474097
+E01008122,Sheffield 012E,Parson Cross,Southey,23,13,0.565,2,53.421969,-1.481007
+E01008123,Sheffield 015E,Southey,Southey,25,12,0.480,3,53.420786,-1.474883
+E01008124,Sheffield 012F,Southey,Southey,27,27,1.000,1,53.416751,-1.484587
+E01008125,Sheffield 009G,Colley,Colley,24,24,1.000,1,53.435193,-1.480933
+E01008126,Sheffield 008A,Worral,Worral,35,23,0.657,2,53.426944,-1.539827
+E01008128,Sheffield 008C,,Bradfield / High Bradfield / Low Bradfield / Rural West,64,22,0.344,9,53.428141,-1.556645
+E01008129,Sheffield 023A,Stannington West,Loxley / Loxley Valley,52,16,0.308,7,53.395765,-1.558887
+E01008130,Sheffield 023B,Loxley / Loxley Valley,Loxley / Loxley Valley,30,30,1.000,1,53.406108,-1.535513
+E01008131,Sheffield 023C,Stannington East and Deer Park,Stannington East and Deer Park,27,18,0.667,2,53.395629,-1.537476
+E01008132,Sheffield 023D,Stannington West,Stannington West,34,34,1.000,1,53.396134,-1.546560
+E01008133,Sheffield 023E,Stannington West,Stannington West,36,27,0.750,2,53.392230,-1.540672
+E01008134,Sheffield 005B,Grenoside,Grenoside,31,31,1.000,1,53.442377,-1.500171
+E01008135,Sheffield 005C,Ecclesfield,Ecclesfield,56,43,0.768,4,53.445336,-1.462552
+E01008136,Sheffield 008D,Wharncliffe Side,Wharncliffe Side,33,33,1.000,1,53.448936,-1.554119
+E01008137,Sheffield 005D,Grenoside,Grenoside,24,20,0.833,2,53.440040,-1.492057
+E01008138,Sheffield 006D,Ecclesfield,Ecclesfield,30,30,1.000,1,53.440825,-1.465421
+E01008139,Sheffield 006E,Ecclesfield,Ecclesfield,29,29,1.000,1,53.438711,-1.462205
+E01008140,Sheffield 008E,Oughtibridge,Oughtibridge,34,34,1.000,1,53.435252,-1.539023
+E01008141,Sheffield 005E,Grenoside,Grenoside,33,29,0.879,2,53.438549,-1.501477
+E01008142,Sheffield 002A,Deepcar,Deepcar,31,29,0.935,2,53.477519,-1.582919
+E01008143,Sheffield 002B,Deepcar,Deepcar,44,44,1.000,1,53.477734,-1.573058
+E01008144,Sheffield 001A,Stocksbridge,Stocksbridge,74,58,0.784,2,53.480583,-1.590943
+E01008145,Sheffield 001B,Stocksbridge,Stocksbridge,28,28,1.000,1,53.477763,-1.597984
+E01008146,Sheffield 002C,Deepcar,Deepcar,24,24,1.000,1,53.474386,-1.570711
+E01008147,Sheffield 002D,Deepcar,Deepcar,45,26,0.578,4,53.472330,-1.578039
+E01008148,Sheffield 001C,Stocksbridge,Stocksbridge,22,22,1.000,1,53.474381,-1.597039
+E01008149,Sheffield 001D,Stocksbridge,Stocksbridge,22,22,1.000,1,53.485280,-1.613469
+E01008150,Sheffield 001E,Stocksbridge,Stocksbridge,30,30,1.000,1,53.482403,-1.602705
+E01008151,Sheffield 024A,Walkley,Walkley,25,25,1.000,1,53.391178,-1.499140
+E01008152,Sheffield 025C,Rivelin / Rivelin Valley,Rivelin / Rivelin Valley,33,26,0.788,3,53.393103,-1.519551
+E01008153,Sheffield 024B,Walkley,Walkley,35,29,0.829,2,53.395441,-1.501344
+E01008154,Sheffield 024C,Crookes,Walkley,27,17,0.630,2,53.393206,-1.506058
+E01008155,Sheffield 024D,Walkley,Walkley,24,24,1.000,1,53.393368,-1.496160
+E01008156,Sheffield 024E,Walkley,Walkley,23,12,0.522,2,53.394313,-1.510611
+E01008157,Sheffield 026D,Hillsborough,Hillsborough,43,18,0.419,5,53.395554,-1.492011
+E01008158,Sheffield 025D,Stannington East and Deer Park,Stannington East and Deer Park,37,22,0.595,2,53.390141,-1.531975
+E01008159,Sheffield 029D,Crookes,Crookes,23,21,0.913,2,53.386830,-1.509987
+E01008160,Sheffield 024F,Hillsborough,Hillsborough,21,9,0.429,5,53.399073,-1.504679
+E01008161,Sheffield 026E,Hillsborough,Hillsborough,68,63,0.926,3,53.399539,-1.498560
+E01032585,Sheffield 072E,Halfway,Halfway,34,28,0.824,2,53.321935,-1.354804
+E01033261,Sheffield 073A,Saint Vincent's and Shalesmoor,Saint Vincent's and Shalesmoor,63,41,0.651,4,53.384036,-1.475460
+E01033262,Sheffield 073B,Saint Vincent's and Shalesmoor,Cathedral Quarter,94,43,0.457,3,53.386091,-1.471278
+E01033263,Sheffield 073C,Neepsend,Kelham / Kelham Island,85,27,0.318,6,53.389279,-1.477369
+E01033264,Sheffield 073D,Cathedral Quarter,City Centre / Town Centre / Heart of the City,162,92,0.568,4,53.383303,-1.467571
+E01033265,Sheffield 074C,City Centre / Town Centre / Heart of the City,City Centre / Town Centre / Heart of the City,78,40,0.513,3,53.381180,-1.474340
+E01033268,Sheffield 075G,Park Hill,City Centre / Town Centre / Heart of the City,146,80,0.548,5,53.382390,-1.457104
+E01033269,Sheffield 022G,Burngreave,Grimesthorpe,405,250,0.617,7,53.392329,-1.460384
+E01033270,Sheffield 022H,Wicker,Neepsend,76,31,0.408,5,53.389538,-1.464915
+E01033271,Sheffield 040E,Little Sheffield,Sharrow,28,9,0.321,4,53.372268,-1.479785
+E01033272,Sheffield 040F,Sharrow,Sharrow,38,34,0.895,2,53.371613,-1.483165
+E01033273,Sheffield 042F,Highfield,Highfield,47,38,0.809,4,53.371199,-1.466840
+E01033274,Sheffield 042G,Cultural Industries Quarter,Cultural Industries Quarter,89,58,0.652,5,53.375788,-1.468115
+E01033275,Sheffield 008F,Middlewood,Middlewood,26,26,1.000,1,53.416672,-1.519255
+E01033276,Sheffield 073E,Netherthorpe,Netherthorpe,46,36,0.783,2,53.385266,-1.479483
+E01033277,Sheffield 011E,Sheffield Lane Top,Parson Cross,51,26,0.510,3,53.426105,-1.467605
+E01033279,Sheffield 076F,Birley Spa,Hackenthorpe,44,20,0.455,3,53.347480,-1.382742
+E01033280,Sheffield 008G,Oughtibridge,Oughtibridge,32,18,0.562,4,53.430249,-1.531732
+E01034842,Sheffield 022I,Page Hall,Page Hall,75,22,0.293,5,53.408459,-1.445394
+E01034843,Sheffield 036F,Broomhill,Broomhill,60,32,0.533,5,53.374145,-1.500228
+E01034844,Sheffield 074F,Devonshire Quarter,Devonshire Quarter,66,38,0.576,3,53.379464,-1.479502
+E01034845,Sheffield 076G,Birley Spa,Birley Spa,27,27,1.000,1,53.346284,-1.391467
+E01034846,Sheffield 076H,Birley Spa,Birley Spa,31,20,0.645,2,53.343073,-1.390422
